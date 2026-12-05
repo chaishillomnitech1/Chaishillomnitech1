@@ -421,7 +421,8 @@ Outstanding contributors receive:
 We take security seriously. Our contracts are:
 
 - ✅ Built with OpenZeppelin v5.0.1
-- ✅ Audited by reputable firms (ongoing)
+- Audit: pending — no public report linked yet
+- Audit report: [pending]
 - ✅ Protected by ReentrancyGuard
 - ✅ Implementing role-based access control
 - ✅ Monitored by automated security scans
