@@ -87,6 +87,8 @@ Every website artifact of the house is sealed into the Artifact Registry on comp
 | 🗺️ **The First Maps — The Record Preserved** | [Exhibit](https://muse.ai/s/the-first-maps-the-record-preserved-xaxo77xmwumxkxhxu/0QPuPWsCAwmmy5amxVLVxcMyfHpdBttTHMV8k6o5V5g) | The first maps gallery — preserved originals, the AMERICA · MDCLXXI coin, and the five-card derived set |
 | 🔥 **God Mode** | [Exhibit](https://muse.ai/s/god-mode-tz77xmwmtenxf/5Z6Vh1VNAnGqJtKF5Zuck8OcFe-sbbaJHra4vcWzpK8) | The immersive exhibit — The One Who Stands Within, the God Mode coins, the house masters cuts |
 | 🌄 **The Morning Trail — One Morning, Five Currents** | [Exhibit](https://muse.ai/s/the-morning-trail-one-morning-f5931b7e-cz77xmwxzxyxz8xs/6dEVxSxzI8bVqOLREn2MoF7EYcp90P-sb7yVfXWxJVY) | One morning's viewing trail woven whole — Lineage · Field · Hidden · Sky · Ground — with THE MADE MOUNTAIN |
+| 🏭 **The Inventors — The Collection** | [Exhibit](https://muse.ai/s/the-inventors-the-collection-xpxz78xfo6oxzwl/sjA_J8bC3LXGe-A-mMs7fuJypTNQ7UadfQ_bHF_TPWw) | Fifteen inventors in the Halls of Making — documented patents, house-built art, and fifteen coins; history preserved exact, evolution layered apart |
+| 🎙️ **The First Verse — The Jubalaires & The Streams That Made Rap** | [Exhibit](https://muse.ai/s/the-first-verse-the-fdf01a74-exk78xfuxgxvxm80/HnZRs39bEG4E08LuIlAXhtvuzzAqidqaa_FGsyhGGbE) | The 1946 Soundie “Noah” and the six streams that converged as rap — thirteen house-original pieces, a documented fact on every coin |
 
 
 ---
