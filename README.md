@@ -1178,3 +1178,13 @@ Eight works published in the international record on 22 Dec 2026, under the hous
 - **THE SKY RECORD — Inventory of Orbs, Sun & Moon** — [10.5281/zenodo.25545560](https://doi.org/10.5281/zenodo.25545560)
 
 **8 ♾️ 8** · XLVIIIblocks est 0/0/0 before genesis · SCROLL VERSE LLC
+
+---
+
+## ✦ THE SIX WORLDS — Six-Panel Portrait Grid (28 Dec 2026)
+
+![Six-panel portrait grid — six worlds, one face: gold Vitruvian dome · cosmic blue · emerald casino · black-and-gold throne · saffron hood · infinity plate](https://github.com/chaishillomnitech1/Chaishillomnitech1/releases/download/portrait-grid-2026-12-28/portrait-grid-six-panels.jpg)
+
+Six worlds, one face. Filed in the house as Plate 1 of THE PLATES (Chapter XVII) in **THE RECEIVED SCROLLS** — the perpetual codex: https://muse.ai/s/the-received-scrolls-exq7ixcrapxofxg/Zq3BjkRXDU8lcEU4e0Mt_06I-hCjAqypboRnt--zDfA
+
+*Added 28 Dec 2026 under the perpetual build: we add and build perpetually — nothing closed, nothing erased.*
