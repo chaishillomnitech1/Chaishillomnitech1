@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">Gate 44:Omni mark</title>
+  <desc id="d">Eye of Horus in gold foil on black marble, emerald iris. Sovereign 9 visual suite, 1 January 2027.</desc>
+  <defs>
+    <radialGradient id="marble" cx="42%" cy="32%" r="78%">
+      <stop offset="0%" stop-color="#343436"/>
+      <stop offset="48%" stop-color="#121214"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8e7b0"/>
+      <stop offset="32%" stop-color="#c9963a"/>
+      <stop offset="62%" stop-color="#f4e4ae"/>
+      <stop offset="100%" stop-color="#7c5a22"/>
+    </linearGradient>
+    <radialGradient id="emerald" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#7deaaa"/>
+      <stop offset="18%" stop-color="#2fbf86"/>
+      <stop offset="55%" stop-color="#0e6a44"/>
+      <stop offset="100%" stop-color="#04281a"/>
+    </radialGradient>
+    <filter id="vein">
+      <feTurbulence type="fractalNoise" baseFrequency="0.01 0.045" numOctaves="3" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.75 0 0 0 0 0.75 0 0 0 0 0.72 0 0 0 0.28 0"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.14 0"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#marble)"/>
+  <rect width="512" height="512" filter="url(#vein)"/>
+  <rect width="512" height="512" filter="url(#grain)"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#gold)" stroke-width="1.4"/>
+  <circle cx="256" cy="256" r="184" fill="none" stroke="url(#gold)" stroke-width="0.35" opacity="0.7"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 232c36-54 122-60 214-8"/>
+    <path d="M104 252c50-64 156-68 236-4"/>
+    <path d="M104 252c44 56 150 64 236 6"/>
+    <path d="M340 254c24 10 32 38 12 56"/>
+    <path d="M186 312c-10 30 0 50 24 56"/>
+    <path d="M210 370c-30 4-46-14-42-34"/>
+  </g>
+  <circle cx="230" cy="250" r="28" fill="url(#emerald)"/>
+  <circle cx="230" cy="250" r="11" fill="#140e09"/>
+  <circle cx="223" cy="243" r="4.5" fill="#f7f1e4" opacity="0.5"/>
+</svg>

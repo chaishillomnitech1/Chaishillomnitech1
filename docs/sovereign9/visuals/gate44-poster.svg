@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1400" role="img" aria-labelledby="t d">
+  <title id="t">Gate 44:Omni poster</title>
+  <desc id="d">Vertical poster. Black marble field, gold foil type, emerald rule, Eye of Horus. Status line RECOVER, EVOLVE, READY.</desc>
+  <defs>
+    <radialGradient id="marble" cx="50%" cy="18%" r="90%">
+      <stop offset="0%" stop-color="#3c3c40"/>
+      <stop offset="42%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8e7b0"/>
+      <stop offset="45%" stop-color="#e0c27a"/>
+      <stop offset="100%" stop-color="#a67c32"/>
+    </linearGradient>
+    <radialGradient id="emerald" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#7deaaa"/>
+      <stop offset="25%" stop-color="#1f9a68"/>
+      <stop offset="100%" stop-color="#04281a"/>
+    </radialGradient>
+    <filter id="vein">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.035" numOctaves="4" seed="21"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.8 0 0 0 0 0.8 0 0 0 0 0.76 0 0 0 0.22 0"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1400" fill="url(#marble)"/>
+  <rect width="900" height="1400" filter="url(#vein)"/>
+  <rect x="48" y="48" width="804" height="1304" fill="none" stroke="url(#gold)" stroke-width="1"/>
+  <text x="80" y="140" fill="url(#gold)" font-family="Palatino, Georgia, serif" font-size="18" letter-spacing="8">SOVEREIGN 9</text>
+  <text x="80" y="280" fill="url(#gold)" font-family="Palatino, Georgia, serif" font-size="92" letter-spacing="2">GATE 44</text>
+  <text x="80" y="360" fill="#f4efe6" font-family="Palatino, Georgia, serif" font-size="64" font-style="italic">Omni</text>
+  <rect x="80" y="400" width="72" height="3" fill="#1b6b45"/>
+  <text x="80" y="450" fill="#cfc6b6" font-family="Palatino, Georgia, serif" font-size="20" letter-spacing="3">1 JANUARY 2027</text>
+  <g fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M230 760c52-76 176-84 308-12"/>
+    <path d="M208 792c72-92 226-98 342-6"/>
+    <path d="M208 792c64 80 216 92 342 8"/>
+    <path d="M550 794c34 14 46 54 18 80"/>
+    <path d="M328 878c-14 44 0 72 34 80"/>
+    <path d="M362 960c-44 6-66-20-60-50"/>
+  </g>
+  <circle cx="392" cy="788" r="40" fill="url(#emerald)"/>
+  <circle cx="392" cy="788" r="15" fill="#140e09"/>
+  <circle cx="381" cy="776" r="6" fill="#f7f1e4" opacity="0.5"/>
+  <text x="80" y="1180" fill="url(#gold)" font-family="Palatino, Georgia, serif" font-size="22" letter-spacing="6">RECOVER</text>
+  <text x="310" y="1180" fill="url(#gold)" font-family="Palatino, Georgia, serif" font-size="22" letter-spacing="6">EVOLVE</text>
+  <text x="530" y="1180" fill="url(#gold)" font-family="Palatino, Georgia, serif" font-size="22" letter-spacing="6">READY</text>
+  <text x="80" y="1248" fill="#9a9388" font-family="Palatino, Georgia, serif" font-size="16" letter-spacing="2">FIRST-PARTY ARCHIVE · NO MINT CLAIM · NO NBA AFFILIATION</text>
+</svg>
